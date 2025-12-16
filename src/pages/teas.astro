@@ -1,0 +1,204 @@
+---
+// Teas/Products page - Premium tea catalog
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout title="Our Teas - Nessam Tea" description="Explore our carefully curated selection of premium tea leaves, each one sourced directly from artisan gardens.">
+  
+  <!-- Page Header -->
+  <section class="section">
+    <div class="container">
+      <div style="text-align: center; max-width: 800px; margin: 0 auto;">
+        <h1>Our Premium Tea Collection</h1>
+        <p>
+          Each tea in our collection represents the pinnacle of craftsmanship and terroir. 
+          From delicate first flush Darjeelings to robust aged pu-erhs, every leaf is 
+          carefully selected for its exceptional character and quality.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tea Categories -->
+  <section class="section section-alt">
+    <div class="container">
+      <h2 style="text-align: center; margin-bottom: 3rem;">Shop by Category</h2>
+      <div class="grid grid-2" style="grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));">
+        <div class="card" style="text-align: center;">
+          <h3>Green Teas</h3>
+          <p>Fresh, grassy, and delicate. From Japanese sencha to Chinese dragon wells.</p>
+          <a href="#green-teas" class="btn btn-secondary">Explore Green</a>
+        </div>
+        <div class="card" style="text-align: center;">
+          <h3>Black Teas</h3>
+          <p>Bold, robust, and full-bodied. Perfect for morning or afternoon enjoyment.</p>
+          <a href="#black-teas" class="btn btn-secondary">Explore Black</a>
+        </div>
+        <div class="card" style="text-align: center;">
+          <h3>Oolong Teas</h3>
+          <p>Complex and nuanced, bridging the gap between green and black teas.</p>
+          <a href="#oolong-teas" class="btn btn-secondary">Explore Oolong</a>
+        </div>
+        <div class="card" style="text-align: center;">
+          <h3>Herbal Blends</h3>
+          <p>Caffeine-free botanical blends crafted for wellness and relaxation.</p>
+          <a href="#herbal-teas" class="btn btn-secondary">Explore Herbal</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Teas Grid -->
+  <section class="section" id="green-teas">
+    <div class="container">
+      <h2 style="margin-bottom: 2rem;">Green Teas</h2>
+      <div class="grid grid-3">
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&h=225&fit=crop&crop=center" alt="Dragon Well Green Tea leaves" class="tea-image" />
+          <div class="card-content">
+            <h3>Dragon Well Green</h3>
+            <p style="font-size: 0.875rem; color: #666; margin-bottom: 0.5rem;">Hangzhou, China</p>
+            <p>Hand-picked leaves with a delicate, sweet flavor and beautiful flat appearance. A true classic.</p>
+          </div>
+          <div class="card-footer" style="display: flex; justify-content: space-between; align-items: center;">
+            <span style="font-weight: 600; color: var(--color-tea-dark);">$24 / 50g</span>
+            <a href="https://buy.stripe.com/test_example_dragon_well" class="btn btn-primary" target="_blank">Buy Now</a>
+          </div>
+        </div>
+        
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=400&h=225&fit=crop&crop=center" alt="Sencha Premium Japanese green tea" class="tea-image" />
+          <div class="card-content">
+            <h3>Sencha Premium</h3>
+            <p style="font-size: 0.875rem; color: #666; margin-bottom: 0.5rem;">Shizuoka, Japan</p>
+            <p>Vibrant green leaves with a fresh, grassy aroma and clean, vegetal finish.</p>
+          </div>
+          <div class="card-footer" style="display: flex; justify-content: space-between; align-items: center;">
+            <span style="font-weight: 600; color: var(--color-tea-dark);">$32 / 50g</span>
+            <a href="https://buy.stripe.com/test_example_sencha" class="btn btn-primary" target="_blank">Buy Now</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1571934811356-5cc061b6821f?w=400&h=225&fit=crop&crop=center" alt="Jasmine Phoenix Pearls rolled tea" class="tea-image" />
+          <div class="card-content">
+            <h3>Jasmine Phoenix Pearls</h3>
+            <p style="font-size: 0.875rem; color: #666; margin-bottom: 0.5rem;">Fujian, China</p>
+            <p>Hand-rolled green tea pearls scented with fresh jasmine flowers. Ethereal and aromatic.</p>
+          </div>
+          <div class="card-footer" style="display: flex; justify-content: space-between; align-items: center;">
+            <span style="font-weight: 600; color: var(--color-tea-dark);">$38 / 50g</span>
+            <a href="https://buy.stripe.com/test_example_jasmine" class="btn btn-primary" target="_blank">Buy Now</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="black-teas">
+    <div class="container">
+      <h2 style="margin-bottom: 2rem;">Black Teas</h2>
+      <div class="grid grid-3">
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1597481499750-3e4b4794e2cd?w=400&h=225&fit=crop&crop=center" alt="Earl Grey Supreme black tea with bergamot" class="tea-image" />
+          <div class="card-content">
+            <h3>Earl Grey Supreme</h3>
+            <p style="font-size: 0.875rem; color: #666; margin-bottom: 0.5rem;">Ceylon & Bergamot</p>
+            <p>Our signature blend with Ceylon black tea, bergamot oil, and cornflower petals.</p>
+          </div>
+          <div class="card-footer" style="display: flex; justify-content: space-between; align-items: center;">
+            <span style="font-weight: 600; color: var(--color-tea-dark);">$28 / 50g</span>
+            <a href="https://buy.stripe.com/test_example_earl_grey" class="btn btn-primary" target="_blank">Buy Now</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?w=400&h=225&fit=crop&crop=center" alt="Darjeeling First Flush black tea leaves" class="tea-image" />
+          <div class="card-content">
+            <h3>Darjeeling First Flush</h3>
+            <p style="font-size: 0.875rem; color: #666; margin-bottom: 0.5rem;">West Bengal, India</p>
+            <p>Light and delicate with muscatel notes. The champagne of teas from high-altitude gardens.</p>
+          </div>
+          <div class="card-footer" style="display: flex; justify-content: space-between; align-items: center;">
+            <span style="font-weight: 600; color: var(--color-tea-dark);">$42 / 50g</span>
+            <a href="https://buy.stripe.com/test_example_darjeeling" class="btn btn-primary" target="_blank">Buy Now</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1559056199-641a0ac8b55e?w=400&h=225&fit=crop&crop=center" alt="English Breakfast black tea blend" class="tea-image" />
+          <div class="card-content">
+            <h3>English Breakfast</h3>
+            <p style="font-size: 0.875rem; color: #666; margin-bottom: 0.5rem;">Assam & Ceylon Blend</p>
+            <p>Full-bodied and malty, perfect with milk. Our carefully balanced breakfast blend.</p>
+          </div>
+          <div class="card-footer" style="display: flex; justify-content: space-between; align-items: center;">
+            <span style="font-weight: 600; color: var(--color-tea-dark);">$26 / 50g</span>
+            <a href="https://buy.stripe.com/test_example_breakfast" class="btn btn-primary" target="_blank">Buy Now</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="oolong-teas">
+    <div class="container">
+      <h2 style="margin-bottom: 2rem;">Oolong Teas</h2>
+      <div class="grid grid-3">
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1563822249548-54a64dc2c3bf?w=400&h=225&fit=crop&crop=center" alt="Mountain Oolong tea from Taiwan" class="tea-image" />
+          <div class="card-content">
+            <h3>Mountain Oolong</h3>
+            <p style="font-size: 0.875rem; color: #666; margin-bottom: 0.5rem;">Alishan, Taiwan</p>
+            <p>High-altitude oolong with complex floral notes and a lingering honey finish.</p>
+          </div>
+          <div class="card-footer" style="display: flex; justify-content: space-between; align-items: center;">
+            <span style="font-weight: 600; color: var(--color-tea-dark);">$36 / 50g</span>
+            <a href="https://buy.stripe.com/test_example_mountain_oolong" class="btn btn-primary" target="_blank">Buy Now</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1610632380989-680fe40816c6?w=400&h=225&fit=crop&crop=center" alt="Da Hong Pao Big Red Robe oolong tea" class="tea-image" />
+          <div class="card-content">
+            <h3>Da Hong Pao</h3>
+            <p style="font-size: 0.875rem; color: #666; margin-bottom: 0.5rem;">Wuyi Mountains, China</p>
+            <p>The legendary "Big Red Robe" with rich, roasted flavors and mineral complexity.</p>
+          </div>
+          <div class="card-footer" style="display: flex; justify-content: space-between; align-items: center;">
+            <span style="font-weight: 600; color: var(--color-tea-dark);">$48 / 50g</span>
+            <a href="https://buy.stripe.com/test_example_da_hong_pao" class="btn btn-primary" target="_blank">Buy Now</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ca4b?w=400&h=225&fit=crop&crop=center" alt="Iron Goddess Tie Guan Yin oolong tea" class="tea-image" />
+          <div class="card-content">
+            <h3>Iron Goddess</h3>
+            <p style="font-size: 0.875rem; color: #666; margin-bottom: 0.5rem;">Fujian, China</p>
+            <p>Traditional Tie Guan Yin with orchid fragrance and smooth, sweet finish.</p>
+          </div>
+          <div class="card-footer" style="display: flex; justify-content: space-between; align-items: center;">
+            <span style="font-weight: 600; color: var(--color-tea-dark);">$34 / 50g</span>
+            <a href="https://buy.stripe.com/test_example_iron_goddess" class="btn btn-primary" target="_blank">Buy Now</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Brewing Guide CTA -->
+  <section class="section section-alt">
+    <div class="container">
+      <div style="text-align: center; max-width: 600px; margin: 0 auto;">
+        <h2>Perfect Your Brewing</h2>
+        <p>
+          Every tea comes with detailed brewing instructions, but we're always here to help you 
+          discover your perfect cup. From water temperature to steeping times, small details make a big difference.
+        </p>
+        <a href="/contact" class="btn btn-primary">Get Brewing Guidance</a>
+      </div>
+    </div>
+  </section>
+
+</BaseLayout>

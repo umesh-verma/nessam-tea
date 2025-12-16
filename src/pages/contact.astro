@@ -1,0 +1,204 @@
+---
+// Contact page - Customer support, tea consultation, and business inquiries
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout title="Contact Us - Nessam Tea" description="Get in touch for tea recommendations, brewing guidance, or any questions about our premium tea collection.">
+  
+  <!-- Page Header -->
+  <section class="section">
+    <div class="container">
+      <div style="text-align: center; max-width: 700px; margin: 0 auto;">
+        <h1>Get in Touch</h1>
+        <p style="font-size: 1.125rem;">
+          Whether you need tea recommendations, brewing guidance, or have questions about our sourcing, 
+          we're here to help. Our tea specialists love sharing their knowledge and helping you 
+          find your perfect cup.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Methods -->
+  <section class="section section-alt">
+    <div class="container">
+      <div class="grid grid-2" style="gap: 3rem;">
+        <div class="card">
+          <h2>How Can We Help?</h2>
+          <div style="margin-bottom: 2rem;">
+            <h4 style="color: var(--color-sage); margin-bottom: 0.5rem;">🍃 Tea Recommendations</h4>
+            <p style="margin-bottom: 1rem;">
+              New to specialty tea or looking for something specific? We'll help you discover 
+              teas that match your taste preferences and brewing setup.
+            </p>
+          </div>
+          
+          <div style="margin-bottom: 2rem;">
+            <h4 style="color: var(--color-sage); margin-bottom: 0.5rem;">🫖 Brewing Guidance</h4>
+            <p style="margin-bottom: 1rem;">
+              Get the most out of your tea with personalized brewing instructions, 
+              equipment recommendations, and troubleshooting tips.
+            </p>
+          </div>
+          
+          <div style="margin-bottom: 2rem;">
+            <h4 style="color: var(--color-sage); margin-bottom: 0.5rem;">🌱 Sourcing Questions</h4>
+            <p style="margin-bottom: 1rem;">
+              Learn more about our partner gardens, farming practices, and the stories 
+              behind each tea in our collection.
+            </p>
+          </div>
+          
+          <div>
+            <h4 style="color: var(--color-sage); margin-bottom: 0.5rem;">🏢 Wholesale & Business</h4>
+            <p>
+              Interested in carrying Nessam Tea in your café, restaurant, or retail space? 
+              Let's discuss wholesale opportunities and custom blending services.
+            </p>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>Contact Information</h3>
+          
+          <div style="margin-bottom: 2rem;">
+            <h4 style="color: var(--color-tea-dark); margin-bottom: 0.5rem;">Email</h4>
+            <p>
+              <a href="mailto:hello@nessamtea.com" style="color: var(--color-sage); font-weight: 500;">hello@nessamtea.com</a>
+            </p>
+            <p style="font-size: 0.875rem; color: #666; margin-top: 0.25rem;">
+              We typically respond within 24 hours
+            </p>
+          </div>
+
+          <div style="margin-bottom: 2rem;">
+            <h4 style="color: var(--color-tea-dark); margin-bottom: 0.5rem;">Phone</h4>
+            <p>
+              <a href="tel:+1-555-TEA-LEAF" style="color: var(--color-sage); font-weight: 500;">+1 (555) TEA-LEAF</a>
+            </p>
+            <p style="font-size: 0.875rem; color: #666; margin-top: 0.25rem;">
+              Monday - Friday, 9 AM - 6 PM EST
+            </p>
+          </div>
+
+          <div style="margin-bottom: 2rem;">
+            <h4 style="color: var(--color-tea-dark); margin-bottom: 0.5rem;">Social Media</h4>
+            <div style="display: flex; gap: 1rem;">
+              <a href="https://instagram.com/nessamtea" style="color: var(--color-sage);">Instagram</a>
+              <a href="https://twitter.com/nessamtea" style="color: var(--color-sage);">Twitter</a>
+              <a href="https://facebook.com/nessamtea" style="color: var(--color-sage);">Facebook</a>
+            </div>
+          </div>
+
+          <div>
+            <h4 style="color: var(--color-tea-dark); margin-bottom: 0.5rem;">Mailing Address</h4>
+            <p style="line-height: 1.4;">
+              Nessam Tea Company<br>
+              123 Tea Garden Lane<br>
+              Portland, OR 97201<br>
+              United States
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Form -->
+  <section class="section">
+    <div class="container">
+      <div style="max-width: 600px; margin: 0 auto;">
+        <h2 style="text-align: center; margin-bottom: 2rem;">Send Us a Message</h2>
+        
+        <!-- Simple contact form - in production, you'd integrate with a service like Netlify Forms, Formspree, or similar -->
+        <form class="card" style="padding: 2rem;" method="POST" action="/contact-success" netlify>
+          <div style="margin-bottom: 1.5rem;">
+            <label for="name" style="display: block; font-weight: 600; margin-bottom: 0.5rem; color: var(--color-tea-dark);">Name</label>
+            <input type="text" id="name" name="name" required 
+                   style="width: 100%; padding: 0.75rem; border: 1px solid #ddd; border-radius: var(--border-radius); font-size: 1rem;">
+          </div>
+
+          <div style="margin-bottom: 1.5rem;">
+            <label for="email" style="display: block; font-weight: 600; margin-bottom: 0.5rem; color: var(--color-tea-dark);">Email</label>
+            <input type="email" id="email" name="email" required 
+                   style="width: 100%; padding: 0.75rem; border: 1px solid #ddd; border-radius: var(--border-radius); font-size: 1rem;">
+          </div>
+
+          <div style="margin-bottom: 1.5rem;">
+            <label for="subject" style="display: block; font-weight: 600; margin-bottom: 0.5rem; color: var(--color-tea-dark);">Subject</label>
+            <select id="subject" name="subject" required 
+                    style="width: 100%; padding: 0.75rem; border: 1px solid #ddd; border-radius: var(--border-radius); font-size: 1rem;">
+              <option value="">Please select a topic</option>
+              <option value="tea-recommendations">Tea Recommendations</option>
+              <option value="brewing-help">Brewing Guidance</option>
+              <option value="sourcing">Sourcing Questions</option>
+              <option value="wholesale">Wholesale Inquiry</option>
+              <option value="order-support">Order Support</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+
+          <div style="margin-bottom: 1.5rem;">
+            <label for="message" style="display: block; font-weight: 600; margin-bottom: 0.5rem; color: var(--color-tea-dark);">Message</label>
+            <textarea id="message" name="message" rows="5" required 
+                      style="width: 100%; padding: 0.75rem; border: 1px solid #ddd; border-radius: var(--border-radius); font-size: 1rem; resize: vertical;"
+                      placeholder="Tell us how we can help you..."></textarea>
+          </div>
+
+          <div style="text-align: center;">
+            <button type="submit" class="btn btn-primary">Send Message</button>
+          </div>
+
+          <p style="text-align: center; font-size: 0.875rem; color: #666; margin-top: 1rem;">
+            We respect your privacy and will never share your information with third parties.
+          </p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section class="section section-alt">
+    <div class="container">
+      <h2 style="text-align: center; margin-bottom: 3rem;">Frequently Asked Questions</h2>
+      
+      <div style="max-width: 800px; margin: 0 auto;">
+        <div class="card" style="margin-bottom: 1rem;">
+          <h4 style="color: var(--color-tea-dark); margin-bottom: 0.5rem;">How fresh are your teas?</h4>
+          <p>
+            All our teas are imported in small batches and stored in optimal conditions. 
+            Most teas are within 6-12 months of harvest, and we indicate harvest dates 
+            on our product pages whenever possible.
+          </p>
+        </div>
+
+        <div class="card" style="margin-bottom: 1rem;">
+          <h4 style="color: var(--color-tea-dark); margin-bottom: 0.5rem;">Do you offer samples?</h4>
+          <p>
+            Yes! We offer sample sets for each tea category, and we can create custom 
+            sample selections based on your preferences. Contact us for personalized recommendations.
+          </p>
+        </div>
+
+        <div class="card" style="margin-bottom: 1rem;">
+          <h4 style="color: var(--color-tea-dark); margin-bottom: 0.5rem;">What's your shipping policy?</h4>
+          <p>
+            We ship worldwide with free shipping on orders over $75 within the US. 
+            International shipping rates are calculated at checkout. All orders are 
+            typically processed within 1-2 business days.
+          </p>
+        </div>
+
+        <div class="card">
+          <h4 style="color: var(--color-tea-dark); margin-bottom: 0.5rem;">Can you help me choose the right tea?</h4>
+          <p>
+            Absolutely! We love helping customers discover new teas. Tell us about your 
+            taste preferences, brewing setup, and what you're looking for, and we'll 
+            provide personalized recommendations.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</BaseLayout>

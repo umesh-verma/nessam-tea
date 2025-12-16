@@ -1,0 +1,107 @@
+---
+// Homepage - Premium tea business landing page
+// Features hero section, brand story, values, and featured teas
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout title="Nessam Tea - Premium Artisan Tea Leaves" description="Discover exceptional tea leaves sourced directly from artisan gardens. Experience the finest quality teas with ethical sourcing and sustainable practices.">
+  
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container">
+      <h1>Where Every Leaf Tells a Story</h1>
+      <p>
+        Discover exceptional tea leaves sourced directly from artisan gardens around the world. 
+        Each cup represents centuries of tradition, sustainable farming, and uncompromising quality.
+      </p>
+      <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+        <a href="/teas" class="btn btn-primary">Explore Our Teas</a>
+        <a href="/about" class="btn btn-secondary">Our Story</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Brand Story Section -->
+  <section class="section">
+    <div class="container">
+      <div class="grid grid-2" style="align-items: center;">
+        <div>
+          <h2>Crafted by Nature, Curated by Passion</h2>
+          <p>
+            At Nessam Tea, we believe that extraordinary tea begins with extraordinary relationships. 
+            We work directly with small-scale farmers and family-owned gardens, ensuring every leaf 
+            is cultivated with care and harvested at the perfect moment.
+          </p>
+          <p>
+            Our commitment goes beyond just great taste. We prioritize sustainable farming practices, 
+            fair wages for farmers, and environmental stewardship, creating tea that you can feel good about with every sip.
+          </p>
+          <a href="/about" class="btn btn-secondary">Learn More About Our Sourcing</a>
+        </div>
+        <div class="card">
+          <h3>Our Values</h3>
+          <ul style="list-style: none; padding: 0;">
+            <li style="padding: 0.5rem 0; border-bottom: 1px solid #f0f0f0;">
+              <strong>Direct Trade:</strong> Building lasting partnerships with tea gardens
+            </li>
+            <li style="padding: 0.5rem 0; border-bottom: 1px solid #f0f0f0;">
+              <strong>Sustainability:</strong> Protecting the environment for future generations
+            </li>
+            <li style="padding: 0.5rem 0; border-bottom: 1px solid #f0f0f0;">
+              <strong>Quality:</strong> Only the finest leaves make it to your cup
+            </li>
+            <li style="padding: 0.5rem 0;">
+              <strong>Transparency:</strong> You know exactly where your tea comes from
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Teas Section -->
+  <section class="section section-alt">
+    <div class="container">
+      <h2 style="text-align: center; margin-bottom: 3rem;">Featured Premium Selections</h2>
+      <div class="grid grid-3">
+        <div class="card">
+          <h3>Dragon Well Green</h3>
+          <p>A delicate, hand-picked green tea from the hills of Hangzhou. Notes of fresh grass and subtle sweetness make this a perfect daily companion.</p>
+          <p style="font-weight: 600; color: var(--color-tea-dark); margin-bottom: 1rem;">$24 / 50g</p>
+          <a href="/teas/dragon-well" class="btn btn-primary">View Details</a>
+        </div>
+        <div class="card">
+          <h3>Earl Grey Supreme</h3>
+          <p>Our signature blend combining Ceylon black tea with bergamot oil and cornflower petals. A sophisticated twist on the classic.</p>
+          <p style="font-weight: 600; color: var(--color-tea-dark); margin-bottom: 1rem;">$28 / 50g</p>
+          <a href="/teas/earl-grey-supreme" class="btn btn-primary">View Details</a>
+        </div>
+        <div class="card">
+          <h3>Mountain Oolong</h3>
+          <p>High-altitude oolong with complex floral notes and a lingering honey finish. Sourced from traditional gardens in Taiwan.</p>
+          <p style="font-weight: 600; color: var(--color-tea-dark); margin-bottom: 1rem;">$36 / 50g</p>
+          <a href="/teas/mountain-oolong" class="btn btn-primary">View Details</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Call to Action Section -->
+  <section class="section">
+    <div class="container">
+      <div style="text-align: center; max-width: 600px; margin: 0 auto;">
+        <h2>Begin Your Tea Journey</h2>
+        <p>
+          Whether you're a tea connoisseur or just beginning to explore, we're here to guide you 
+          to the perfect cup. Every order comes with detailed brewing instructions and our 
+          satisfaction guarantee.
+        </p>
+        <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+          <a href="/teas" class="btn btn-primary">Shop All Teas</a>
+          <a href="/contact" class="btn btn-secondary">Get Tea Recommendations</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</BaseLayout>

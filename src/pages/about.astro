@@ -1,0 +1,193 @@
+---
+// About page - Company story, sourcing philosophy, and values
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout title="About Us - Nessam Tea" description="Learn about our journey, sourcing philosophy, and commitment to sustainable tea farming practices.">
+  
+  <!-- Page Hero -->
+  <section class="section">
+    <div class="container">
+      <div style="text-align: center; max-width: 800px; margin: 0 auto;">
+        <h1>Our Story</h1>
+        <p style="font-size: 1.125rem;">
+          Founded on the belief that exceptional tea comes from exceptional relationships, 
+          Nessam Tea bridges the gap between ancient tea traditions and modern sustainability.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Founder Story -->
+  <section class="section section-alt">
+    <div class="container">
+      <div class="grid grid-2" style="align-items: center; gap: 4rem;">
+        <div>
+          <h2>A Journey That Started with One Cup</h2>
+          <p>
+            It all began during a backpacking trip through the tea gardens of Darjeeling in 2018. 
+            Sitting with Ravi, a third-generation tea farmer, sharing his family's hand-picked 
+            first flush over a simple wood fire, I experienced tea in a way I never had before.
+          </p>
+          <p>
+            That cup wasn't just about flavor—it was about place, people, and generations of knowledge. 
+            Ravi spoke about the challenges small farmers face, the pressure to sell to large 
+            corporations at unfair prices, and his dream of connecting directly with tea lovers 
+            who would appreciate his craft.
+          </p>
+          <p>
+            Nessam Tea was born from that conversation, with a commitment to create direct, 
+            sustainable relationships that honor both the artisans who grow our tea and the 
+            customers who cherish it.
+          </p>
+        </div>
+        <div class="card">
+          <div style="aspect-ratio: 4/3; background: linear-gradient(135deg, #8b9a7a, #6b7c5d); border-radius: 0.375rem; margin-bottom: 1rem; display: flex; align-items: center; justify-content: center; color: white; font-style: italic;">
+            Tea garden photo placeholder
+          </div>
+          <p style="text-align: center; font-style: italic; color: #666; font-size: 0.875rem;">
+            Our partner gardens in Darjeeling, where our journey began
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sourcing Philosophy -->
+  <section class="section">
+    <div class="container">
+      <div style="text-align: center; margin-bottom: 3rem;">
+        <h2>Our Sourcing Philosophy</h2>
+        <p style="max-width: 600px; margin: 0 auto;">
+          We believe that great tea starts with great relationships. Here's how we work 
+          with tea gardens and farmers around the world.
+        </p>
+      </div>
+      
+      <div class="grid grid-2" style="gap: 3rem;">
+        <div class="card">
+          <h3>Direct Trade Partnerships</h3>
+          <p>
+            We work directly with tea gardens and cooperatives, cutting out middlemen to ensure 
+            fair prices for farmers. Our partnerships are built on trust, transparency, and 
+            long-term commitment.
+          </p>
+          <ul style="padding-left: 1.5rem; color: var(--color-text-light);">
+            <li>Fair pricing above commodity market rates</li>
+            <li>Multi-year contracts for stability</li>
+            <li>Annual farm visits and relationship building</li>
+            <li>Support for sustainable farming initiatives</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Quality & Terroir</h3>
+          <p>
+            Every tea we source expresses the unique character of its origin—the soil, climate, 
+            altitude, and processing methods that make each garden special.
+          </p>
+          <ul style="padding-left: 1.5rem; color: var(--color-text-light);">
+            <li>Small-batch, artisanal processing</li>
+            <li>Harvest timing for optimal flavor</li>
+            <li>Traditional cultivation methods</li>
+            <li>Regular quality cupping and evaluation</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Environmental Stewardship</h3>
+          <p>
+            We prioritize gardens that use sustainable, organic, and biodynamic practices. 
+            Tea cultivation should enhance, not deplete, the natural ecosystem.
+          </p>
+          <ul style="padding-left: 1.5rem; color: var(--color-text-light);">
+            <li>Organic and biodynamic certifications</li>
+            <li>Biodiversity conservation programs</li>
+            <li>Water conservation techniques</li>
+            <li>Soil health and regenerative practices</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Community Impact</h3>
+          <p>
+            Our partnerships extend beyond tea to support education, healthcare, and 
+            infrastructure development in tea-growing communities.
+          </p>
+          <ul style="padding-left: 1.5rem; color: var(--color-text-light);">
+            <li>Educational scholarships for children</li>
+            <li>Healthcare and safety programs</li>
+            <li>Women's empowerment initiatives</li>
+            <li>Infrastructure and technology improvements</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Our Partners -->
+  <section class="section section-alt">
+    <div class="container">
+      <h2 style="text-align: center; margin-bottom: 3rem;">Our Garden Partners</h2>
+      <div class="grid grid-3">
+        <div class="card" style="text-align: center;">
+          <h4>Ravi's Heritage Garden</h4>
+          <p style="color: #666; font-size: 0.875rem; margin-bottom: 0.5rem;">Darjeeling, India</p>
+          <p>
+            Third-generation family farm specializing in first and second flush Darjeelings. 
+            Organic certified since 2015.
+          </p>
+        </div>
+
+        <div class="card" style="text-align: center;">
+          <h4>Mountain Mist Cooperative</h4>
+          <p style="color: #666; font-size: 0.875rem; margin-bottom: 0.5rem;">Alishan, Taiwan</p>
+          <p>
+            High-altitude oolong specialists. A cooperative of 12 families maintaining 
+            traditional processing methods.
+          </p>
+        </div>
+
+        <div class="card" style="text-align: center;">
+          <h4>Sunrise Tea Gardens</h4>
+          <p style="color: #666; font-size: 0.875rem; margin-bottom: 0.5rem;">Shizuoka, Japan</p>
+          <p>
+            Award-winning sencha producers using sustainable farming practices and 
+            innovative processing techniques.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Our Promise -->
+  <section class="section">
+    <div class="container">
+      <div style="text-align: center; max-width: 700px; margin: 0 auto;">
+        <h2>Our Promise to You</h2>
+        <p>
+          When you choose Nessam Tea, you're not just getting exceptional tea—you're becoming 
+          part of a supply chain built on fairness, sustainability, and respect for tradition.
+        </p>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 2rem; margin-top: 2rem;">
+          <div>
+            <h4 style="color: var(--color-sage);">Transparency</h4>
+            <p>Know exactly where your tea comes from and how it was grown.</p>
+          </div>
+          <div>
+            <h4 style="color: var(--color-sage);">Quality</h4>
+            <p>Every batch is cupped and approved before reaching your cup.</p>
+          </div>
+          <div>
+            <h4 style="color: var(--color-sage);">Impact</h4>
+            <p>Your purchase directly supports farming communities and sustainable practices.</p>
+          </div>
+        </div>
+        <div style="margin-top: 2rem;">
+          <a href="/teas" class="btn btn-primary">Explore Our Teas</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</BaseLayout>

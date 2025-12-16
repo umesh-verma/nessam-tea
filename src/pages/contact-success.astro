@@ -1,0 +1,42 @@
+---
+// Contact Success page - Thank you message after form submission
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout title="Message Sent - Nessam Tea" description="Thank you for contacting Nessam Tea. We'll get back to you soon!">
+  
+  <section class="section">
+    <div class="container">
+      <div style="text-align: center; max-width: 600px; margin: 0 auto;">
+        <div style="background: linear-gradient(135deg, var(--color-sage), var(--color-tea-light)); color: white; padding: 3rem; border-radius: var(--border-radius); margin-bottom: 2rem;">
+          <h1>Thank You!</h1>
+          <p style="font-size: 1.125rem; color: rgba(255, 255, 255, 0.9); margin-bottom: 0;">
+            Your message has been sent successfully. We typically respond within 24 hours.
+          </p>
+        </div>
+        
+        <div class="card">
+          <h2>What's Next?</h2>
+          <p>
+            While you wait for our response, why not explore our tea collection or 
+            learn more about our sourcing practices?
+          </p>
+          <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; margin-top: 2rem;">
+            <a href="/teas" class="btn btn-primary">Browse Our Teas</a>
+            <a href="/about" class="btn btn-secondary">Our Story</a>
+            <a href="/" class="btn btn-secondary">Back to Home</a>
+          </div>
+        </div>
+
+        <div style="margin-top: 2rem; font-size: 0.875rem; color: #666;">
+          <p>
+            <strong>Need immediate assistance?</strong><br>
+            Call us at <a href="tel:+1-555-TEA-LEAF" style="color: var(--color-sage);">+1 (555) TEA-LEAF</a> 
+            or email <a href="mailto:hello@nessamtea.com" style="color: var(--color-sage);">hello@nessamtea.com</a>
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</BaseLayout>

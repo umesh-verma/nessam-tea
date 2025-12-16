@@ -1,0 +1,75 @@
+---
+// BaseLayout.astro - Main layout for all pages
+// Provides semantic HTML structure, meta tags, and navigation
+import '../styles/global.css';
+
+interface Props {
+  title: string;
+  description?: string;
+  image?: string;
+}
+
+const { title, description = "Premium tea leaves sourced directly from artisan gardens", image = "/tea-hero.jpg" } = Astro.props;
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="description" content={description} />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+    <!-- Open Graph / Social Media -->
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:image" content={image} />
+    <meta property="og:type" content="website" />
+    
+    <!-- SEO -->
+    <link rel="canonical" href={Astro.url} />
+    <title>{title}</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    
+    <!-- Styles -->
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav-container">
+        <div class="nav-brand">
+          <a href="/" class="brand-link">Nessam Tea</a>
+        </div>
+        <ul class="nav-menu">
+          <li><a href="/">Home</a></li>
+          <li><a href="/teas">Teas</a></li>
+          <li><a href="/about">About</a></li>
+          <li><a href="/contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <slot />
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-container">
+        <div class="footer-brand">
+          <h3>Nessam Tea</h3>
+          <p>Premium tea leaves, ethically sourced</p>
+        </div>
+        <div class="footer-links">
+          <ul>
+            <li><a href="/teas">Our Teas</a></li>
+            <li><a href="/about">Sourcing</a></li>
+            <li><a href="/contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-legal">
+          <p>&copy; {new Date().getFullYear()} Nessam Tea. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
