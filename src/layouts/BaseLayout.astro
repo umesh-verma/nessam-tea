@@ -29,47 +29,188 @@ const { title, description = "Premium tea leaves sourced directly from artisan g
     <link rel="canonical" href={Astro.url} />
     <title>{title}</title>
     
+    <!-- Additional SEO meta tags -->
+    <meta name="robots" content="index, follow" />
+    <meta name="author" content="Nessam Tea" />
+    <meta name="theme-color" content="#8b9a7a" />
+    
     <!-- Favicon -->
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    
+    <!-- Performance hints -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="dns-prefetch" href="https://buy.stripe.com" />
+    
+    <!-- Structured data for SEO -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "Nessam Tea",
+        "description": "Premium Indian tea leaves sourced directly from Assam, Darjeeling, and Nilgiri gardens",
+        "url": "https://nessamtea.com",
+        "logo": "https://nessamtea.com/logo.png",
+        "sameAs": [
+          "https://instagram.com/nessamtea",
+          "https://twitter.com/nessamtea",
+          "https://facebook.com/nessamtea"
+        ],
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "telephone": "+1-555-TEA-LEAF",
+          "contactType": "Customer Service",
+          "email": "hello@nessamtea.com"
+        }
+      }
+    </script>
     
     <!-- Styles -->
   </head>
   <body>
-    <header class="site-header">
-      <nav class="nav-container">
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    
+    <header class="site-header" role="banner">
+      <nav class="nav-container" role="navigation" aria-label="Main navigation">
         <div class="nav-brand">
-          <a href="/" class="brand-link">Nessam Tea</a>
+          <a href="/" class="brand-link" aria-label="Nessam Tea - Home">Nessam Tea</a>
         </div>
-        <ul class="nav-menu">
-          <li><a href="/">Home</a></li>
-          <li><a href="/teas">Teas</a></li>
-          <li><a href="/about">About</a></li>
-          <li><a href="/contact">Contact</a></li>
+        
+        <button class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-menu">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M3 12H21M3 6H21M3 18H21" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+        
+        <ul class="nav-menu" id="nav-menu">
+          <li><a href="/" aria-current={Astro.url.pathname === '/' ? 'page' : undefined}>Home</a></li>
+          <li><a href="/teas" aria-current={Astro.url.pathname === '/teas' ? 'page' : undefined}>Teas</a></li>
+          <li><a href="/about" aria-current={Astro.url.pathname === '/about' ? 'page' : undefined}>About</a></li>
+          <li><a href="/contact" aria-current={Astro.url.pathname === '/contact' ? 'page' : undefined}>Contact</a></li>
         </ul>
       </nav>
     </header>
 
-    <main>
+    <main id="main-content" role="main">
       <slot />
     </main>
 
-    <footer class="site-footer">
+    <footer class="site-footer" role="contentinfo">
       <div class="footer-container">
         <div class="footer-brand">
           <h3>Nessam Tea</h3>
-          <p>Premium tea leaves, ethically sourced</p>
+          <p>Premium Indian tea leaves, ethically sourced from Assam, Darjeeling & Nilgiri</p>
+          <div class="social-links" style="margin-top: var(--space-md);">
+            <a href="https://instagram.com/nessamtea" aria-label="Follow us on Instagram" style="margin-right: var(--space-md);">📷</a>
+            <a href="https://twitter.com/nessamtea" aria-label="Follow us on Twitter" style="margin-right: var(--space-md);">🐦</a>
+            <a href="https://facebook.com/nessamtea" aria-label="Follow us on Facebook">📘</a>
+          </div>
         </div>
+        
         <div class="footer-links">
+          <h4 style="color: var(--color-white); margin-bottom: var(--space-md);">Quick Links</h4>
           <ul>
             <li><a href="/teas">Our Teas</a></li>
-            <li><a href="/about">Sourcing</a></li>
-            <li><a href="/contact">Contact</a></li>
+            <li><a href="/about">Our Story</a></li>
+            <li><a href="/contact">Contact Us</a></li>
+            <li><a href="/contact?subject=wholesale">Wholesale</a></li>
           </ul>
         </div>
+        
+        <div class="footer-links">
+          <h4 style="color: var(--color-white); margin-bottom: var(--space-md);">Support</h4>
+          <ul>
+            <li><a href="mailto:hello@nessamtea.com">Email Support</a></li>
+            <li><a href="tel:+1-555-TEA-LEAF">Call Us</a></li>
+            <li><a href="/brewing-guide">Brewing Guide</a></li>
+            <li><a href="/shipping">Shipping Info</a></li>
+          </ul>
+        </div>
+        
         <div class="footer-legal">
           <p>&copy; {new Date().getFullYear()} Nessam Tea. All rights reserved.</p>
+          <p style="font-size: var(--font-size-xs); margin-top: var(--space-sm);">Made with 🍃 for tea lovers worldwide</p>
         </div>
       </div>
     </footer>
+    
+    <script>
+      // Mobile navigation toggle
+      document.addEventListener('DOMContentLoaded', function() {
+        const navToggle = document.querySelector('.nav-toggle') as HTMLButtonElement;
+        const navMenu = document.querySelector('.nav-menu') as HTMLElement;
+        
+        if (navToggle && navMenu) {
+          navToggle.addEventListener('click', function() {
+            const isOpen = navMenu.classList.contains('open');
+            navMenu.classList.toggle('open');
+            navToggle.setAttribute('aria-expanded', String(!isOpen));
+          });
+          
+          // Close menu when clicking outside
+          document.addEventListener('click', function(e: Event) {
+            const target = e.target as Node;
+            if (!navToggle.contains(target) && !navMenu.contains(target)) {
+              navMenu.classList.remove('open');
+              navToggle.setAttribute('aria-expanded', 'false');
+            }
+          });
+          
+          // Close menu on escape key
+          document.addEventListener('keydown', function(e: KeyboardEvent) {
+            if (e.key === 'Escape' && navMenu.classList.contains('open')) {
+              navMenu.classList.remove('open');
+              navToggle.setAttribute('aria-expanded', 'false');
+              navToggle.focus();
+            }
+          });
+        }
+        
+        // Scroll animations
+        const observer = new IntersectionObserver((entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('in-view');
+            }
+          });
+        }, {
+          threshold: 0.1,
+          rootMargin: '0px 0px -50px 0px'
+        });
+        
+        document.querySelectorAll('.scroll-animate').forEach((el) => {
+          observer.observe(el);
+        });
+        
+        // Enhanced button interactions
+        document.querySelectorAll('.btn').forEach((btn: Element) => {
+          btn.addEventListener('click', function(this: HTMLAnchorElement, e: Event) {
+            if (this.href && this.href.startsWith('https://buy.stripe.com')) {
+              this.classList.add('btn-loading');
+              setTimeout(() => {
+                this.classList.remove('btn-loading');
+              }, 2000);
+            }
+          });
+        });
+        
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach((anchor: Element) => {
+          anchor.addEventListener('click', function (this: HTMLAnchorElement, e: Event) {
+            e.preventDefault();
+            const href = this.getAttribute('href');
+            if (href) {
+              const target = document.querySelector(href);
+              if (target) {
+                target.scrollIntoView({
+                  behavior: 'smooth',
+                  block: 'start'
+                });
+              }
+            }
+          });
+        });
+      });
+    </script>
   </body>
 </html>

@@ -6,7 +6,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 <BaseLayout title="Contact Us - Nessam Tea" description="Get in touch for tea recommendations, brewing guidance, or any questions about our premium tea collection.">
   
   <!-- Page Header -->
-  <section class="section">
+  <section class="hero">
     <div class="container">
       <div style="text-align: center; max-width: 700px; margin: 0 auto;">
         <h1>Get in Touch</h1>
@@ -111,42 +111,53 @@ import BaseLayout from '../layouts/BaseLayout.astro';
         <h2 style="text-align: center; margin-bottom: 2rem;">Send Us a Message</h2>
         
         <!-- Simple contact form - in production, you'd integrate with a service like Netlify Forms, Formspree, or similar -->
-        <form class="card" style="padding: 2rem;" method="POST" action="/contact-success" netlify>
-          <div style="margin-bottom: 1.5rem;">
-            <label for="name" style="display: block; font-weight: 600; margin-bottom: 0.5rem; color: var(--color-tea-dark);">Name</label>
-            <input type="text" id="name" name="name" required 
-                   style="width: 100%; padding: 0.75rem; border: 1px solid #ddd; border-radius: var(--border-radius); font-size: 1rem;">
+        <form class="card scroll-animate" style="padding: var(--space-2xl);" method="POST" action="/contact-success" novalidate>
+          <div class="form-group">
+            <label for="name" class="form-label">Full Name *</label>
+            <input type="text" id="name" name="name" class="form-input focus-ring" required autocomplete="name" aria-describedby="name-help">
+            <div id="name-help" class="form-helper">We'll use this to personalize our response</div>
           </div>
 
-          <div style="margin-bottom: 1.5rem;">
-            <label for="email" style="display: block; font-weight: 600; margin-bottom: 0.5rem; color: var(--color-tea-dark);">Email</label>
-            <input type="email" id="email" name="email" required 
-                   style="width: 100%; padding: 0.75rem; border: 1px solid #ddd; border-radius: var(--border-radius); font-size: 1rem;">
+          <div class="form-group">
+            <label for="email" class="form-label">Email Address *</label>
+            <input type="email" id="email" name="email" class="form-input focus-ring" required autocomplete="email" aria-describedby="email-help">
+            <div id="email-help" class="form-helper">We'll never share your email with anyone</div>
           </div>
 
-          <div style="margin-bottom: 1.5rem;">
-            <label for="subject" style="display: block; font-weight: 600; margin-bottom: 0.5rem; color: var(--color-tea-dark);">Subject</label>
-            <select id="subject" name="subject" required 
-                    style="width: 100%; padding: 0.75rem; border: 1px solid #ddd; border-radius: var(--border-radius); font-size: 1rem;">
-              <option value="">Please select a topic</option>
-              <option value="tea-recommendations">Tea Recommendations</option>
-              <option value="brewing-help">Brewing Guidance</option>
-              <option value="sourcing">Sourcing Questions</option>
-              <option value="wholesale">Wholesale Inquiry</option>
-              <option value="order-support">Order Support</option>
-              <option value="other">Other</option>
+          <div class="form-group">
+            <label for="subject" class="form-label">How can we help? *</label>
+            <select id="subject" name="subject" class="form-select focus-ring" required aria-describedby="subject-help">
+              <option value="">Please select a topic...</option>
+              <option value="tea-recommendations">🍃 Tea Recommendations</option>
+              <option value="brewing-help">🫖 Brewing Guidance</option>
+              <option value="sourcing">🌱 Sourcing Questions</option>
+              <option value="wholesale">🏪 Wholesale Inquiry</option>
+              <option value="order-support">📦 Order Support</option>
+              <option value="other">💬 Other</option>
             </select>
+            <div id="subject-help" class="form-helper">Choose the topic that best matches your inquiry</div>
           </div>
 
-          <div style="margin-bottom: 1.5rem;">
-            <label for="message" style="display: block; font-weight: 600; margin-bottom: 0.5rem; color: var(--color-tea-dark);">Message</label>
-            <textarea id="message" name="message" rows="5" required 
-                      style="width: 100%; padding: 0.75rem; border: 1px solid #ddd; border-radius: var(--border-radius); font-size: 1rem; resize: vertical;"
-                      placeholder="Tell us how we can help you..."></textarea>
+          <div class="form-group">
+            <label for="message" class="form-label">Your Message *</label>
+            <textarea id="message" name="message" rows="6" class="form-textarea focus-ring" required 
+                      placeholder="Tell us more about how we can help you discover the perfect tea..."
+                      aria-describedby="message-help"></textarea>
+            <div id="message-help" class="form-helper">The more details you provide, the better we can help you</div>
           </div>
 
-          <div style="text-align: center;">
-            <button type="submit" class="btn btn-primary">Send Message</button>
+          <div class="form-group">
+            <label style="display: flex; align-items: center; gap: var(--space-sm); font-weight: normal; cursor: pointer;">
+              <input type="checkbox" id="newsletter" name="newsletter" class="focus-ring">
+              📧 Keep me updated with tea tips, brewing guides, and new arrivals
+            </label>
+          </div>
+
+          <div class="form-actions" style="display: flex; gap: var(--space-md); align-items: center; flex-wrap: wrap; justify-content: space-between;">
+            <button type="submit" class="btn btn-primary hover-lift" id="contact-submit">
+              <span>Send Message</span>
+            </button>
+            <div class="form-helper" style="margin: 0;">⚡ We respond within 24 hours</div>
           </div>
 
           <p style="text-align: center; font-size: 0.875rem; color: #666; margin-top: 1rem;">
@@ -156,6 +167,57 @@ import BaseLayout from '../layouts/BaseLayout.astro';
       </div>
     </div>
   </section>
+
+<script>
+  document.addEventListener('DOMContentLoaded', function() {
+    const form = document.querySelector('form') as HTMLFormElement;
+    const submitBtn = document.getElementById('contact-submit') as HTMLButtonElement;
+    
+    if (form && submitBtn) {
+      // Form validation
+      form.addEventListener('submit', function(e: Event) {
+        e.preventDefault();
+        
+        // Show loading state
+        submitBtn.classList.add('btn-loading');
+        submitBtn.disabled = true;
+        
+        // Simulate form submission (in production, this would be real)
+        setTimeout(() => {
+          // Redirect to success page
+          window.location.href = '/contact-success';
+        }, 1500);
+      });
+      
+      // Real-time validation
+      const inputs = form.querySelectorAll('input, select, textarea');
+      inputs.forEach((input: Element) => {
+        input.addEventListener('blur', function(this: HTMLInputElement | HTMLSelectElement | HTMLTextAreaElement) {
+          validateField(this);
+        });
+        
+        input.addEventListener('input', function(this: HTMLInputElement | HTMLSelectElement | HTMLTextAreaElement) {
+          if (this.classList.contains('invalid')) {
+            validateField(this);
+          }
+        });
+      });
+    }
+    
+    function validateField(field: HTMLInputElement | HTMLSelectElement | HTMLTextAreaElement) {
+      const isValid = field.checkValidity();
+      const fieldElement = field as HTMLElement;
+      
+      if (isValid) {
+        field.classList.remove('invalid');
+        fieldElement.style.borderColor = 'var(--color-sage)';
+      } else {
+        field.classList.add('invalid');
+        fieldElement.style.borderColor = '#ef4444';
+      }
+    }
+  });
+</script>
 
   <!-- FAQ Section -->
   <section class="section section-alt">

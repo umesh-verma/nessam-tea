@@ -6,14 +6,14 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 <BaseLayout title="Our Teas - Nessam Tea" description="Explore our carefully curated selection of premium tea leaves, each one sourced directly from artisan gardens.">
   
   <!-- Page Header -->
-  <section class="section">
+  <section class="hero">
     <div class="container">
       <div style="text-align: center; max-width: 800px; margin: 0 auto;">
-        <h1>Our Premium Tea Collection</h1>
+        <h1>Premium Indian Tea Collection</h1>
         <p>
-          Each tea in our collection represents the pinnacle of craftsmanship and terroir. 
-          From delicate first flush Darjeelings to robust aged pu-erhs, every leaf is 
-          carefully selected for its exceptional character and quality.
+          Discover the finest teas from the gardens of India, with a special focus on the 
+          legendary Assam region. From robust CTC blends to delicate first flush Darjeelings, 
+          each tea celebrates India's rich tea heritage and unparalleled terroir.
         </p>
       </div>
     </div>
@@ -22,165 +22,165 @@ import BaseLayout from '../layouts/BaseLayout.astro';
   <!-- Tea Categories -->
   <section class="section section-alt">
     <div class="container">
-      <h2 style="text-align: center; margin-bottom: 3rem;">Shop by Category</h2>
+      <h2 style="text-align: center; margin-bottom: 3rem;">Shop by Region</h2>
       <div class="grid grid-2" style="grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));">
         <div class="card" style="text-align: center;">
-          <h3>Green Teas</h3>
-          <p>Fresh, grassy, and delicate. From Japanese sencha to Chinese dragon wells.</p>
-          <a href="#green-teas" class="btn btn-secondary">Explore Green</a>
+          <h3>Assam Teas</h3>
+          <p>Our specialty! Bold, malty, and robust teas from India's premier tea region.</p>
+          <a href="#assam-teas" class="btn btn-secondary">Explore Assam</a>
         </div>
         <div class="card" style="text-align: center;">
-          <h3>Black Teas</h3>
-          <p>Bold, robust, and full-bodied. Perfect for morning or afternoon enjoyment.</p>
-          <a href="#black-teas" class="btn btn-secondary">Explore Black</a>
+          <h3>Darjeeling Teas</h3>
+          <p>Delicate and muscatel from the foothills of the Himalayas.</p>
+          <a href="#darjeeling-teas" class="btn btn-secondary">Explore Darjeeling</a>
         </div>
         <div class="card" style="text-align: center;">
-          <h3>Oolong Teas</h3>
-          <p>Complex and nuanced, bridging the gap between green and black teas.</p>
-          <a href="#oolong-teas" class="btn btn-secondary">Explore Oolong</a>
+          <h3>Nilgiri Teas</h3>
+          <p>Bright and citrusy teas from the Blue Mountains of South India.</p>
+          <a href="#nilgiri-teas" class="btn btn-secondary">Explore Nilgiri</a>
         </div>
         <div class="card" style="text-align: center;">
-          <h3>Herbal Blends</h3>
-          <p>Caffeine-free botanical blends crafted for wellness and relaxation.</p>
-          <a href="#herbal-teas" class="btn btn-secondary">Explore Herbal</a>
+          <h3>Traditional Blends</h3>
+          <p>Classic Indian chai blends and masala teas steeped in tradition.</p>
+          <a href="#indian-blends" class="btn btn-secondary">Explore Blends</a>
         </div>
       </div>
     </div>
   </section>
 
   <!-- Featured Teas Grid -->
-  <section class="section" id="green-teas">
+  <section class="section" id="assam-teas">
     <div class="container">
-      <h2 style="margin-bottom: 2rem;">Green Teas</h2>
+      <h2 style="margin-bottom: 2rem;">Assam Teas - Our Specialty</h2>
       <div class="grid grid-3">
         <div class="card">
-          <img src="/images/green-tea-leaves.jpg" alt="Dragon Well Green Tea leaves" class="tea-image" />
+          <img src="/images/assam-ftgfop.webp" alt="Assam FTGFOP Premium Black Tea" class="tea-image" />
           <div class="card-content">
-            <h3>Dragon Well Green</h3>
-            <p style="font-size: 0.875rem; color: #666; margin-bottom: 0.5rem;">Hangzhou, China</p>
-            <p>Hand-picked leaves with a delicate, sweet flavor and beautiful flat appearance. A true classic.</p>
+            <h3>Assam FTGFOP</h3>
+            <p style="font-size: 0.875rem; color: #666; margin-bottom: 0.5rem;">Upper Assam, India</p>
+            <p>Finest Tippy Golden Flowery Orange Pekoe. Rich, malty, and robust with golden tips.</p>
           </div>
           <div class="card-footer" style="display: flex; justify-content: space-between; align-items: center;">
-            <span style="font-weight: 600; color: var(--color-tea-dark);">$24 / 50g</span>
-            <a href="https://buy.stripe.com/test_example_dragon_well" class="btn btn-primary" target="_blank">Buy Now</a>
+            <span style="font-weight: 600; color: var(--color-tea-dark);">₹850 / 50g</span>
+            <a href="https://buy.stripe.com/test_example_assam_ftgfop" class="btn btn-primary" target="_blank">Buy Now</a>
           </div>
         </div>
         
         <div class="card">
-          <img src="/images/sencha-leaves.jpg" alt="Sencha Premium Japanese green tea" class="tea-image" />
+          <img src="/images/loose-ctc-black-tea-500x500.webp" alt="Assam CTC Strong Breakfast Tea" class="tea-image" />
           <div class="card-content">
-            <h3>Sencha Premium</h3>
-            <p style="font-size: 0.875rem; color: #666; margin-bottom: 0.5rem;">Shizuoka, Japan</p>
-            <p>Vibrant green leaves with a fresh, grassy aroma and clean, vegetal finish.</p>
+            <h3>Assam CTC Strong</h3>
+            <p style="font-size: 0.875rem; color: #666; margin-bottom: 0.5rem;">Dibrugarh, Assam</p>
+            <p>Bold Crush, Tear & Curl tea perfect for milk tea. The authentic chai experience.</p>
           </div>
           <div class="card-footer" style="display: flex; justify-content: space-between; align-items: center;">
-            <span style="font-weight: 600; color: var(--color-tea-dark);">$32 / 50g</span>
-            <a href="https://buy.stripe.com/test_example_sencha" class="btn btn-primary" target="_blank">Buy Now</a>
+            <span style="font-weight: 600; color: var(--color-tea-dark);">₹680 / 50g</span>
+            <a href="https://buy.stripe.com/test_example_assam_ctc" class="btn btn-primary" target="_blank">Buy Now</a>
           </div>
         </div>
 
         <div class="card">
-          <img src="/images/tea-plantation.jpg" alt="Jasmine Phoenix Pearls rolled tea" class="tea-image" />
+          <img src="/images/assam_plantation.avif" alt="Assam Golden Tippy Orthodox Tea" class="tea-image" />
           <div class="card-content">
-            <h3>Jasmine Phoenix Pearls</h3>
-            <p style="font-size: 0.875rem; color: #666; margin-bottom: 0.5rem;">Fujian, China</p>
-            <p>Hand-rolled green tea pearls scented with fresh jasmine flowers. Ethereal and aromatic.</p>
+            <h3>Assam Golden Tippy</h3>
+            <p style="font-size: 0.875rem; color: #666; margin-bottom: 0.5rem;">Tinsukia, Assam</p>
+            <p>Orthodox processed with abundant golden tips. Full-bodied with honey notes.</p>
           </div>
           <div class="card-footer" style="display: flex; justify-content: space-between; align-items: center;">
-            <span style="font-weight: 600; color: var(--color-tea-dark);">$38 / 50g</span>
-            <a href="https://buy.stripe.com/test_example_jasmine" class="btn btn-primary" target="_blank">Buy Now</a>
+            <span style="font-weight: 600; color: var(--color-tea-dark);">₹980 / 50g</span>
+            <a href="https://buy.stripe.com/test_example_assam_golden" class="btn btn-primary" target="_blank">Buy Now</a>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <section class="section section-alt" id="black-teas">
+  <section class="section section-alt" id="darjeeling-teas">
     <div class="container">
-      <h2 style="margin-bottom: 2rem;">Black Teas</h2>
+      <h2 style="margin-bottom: 2rem;">Darjeeling Teas</h2>
       <div class="grid grid-3">
         <div class="card">
-          <img src="/images/earl-grey-new.jpg" alt="Earl Grey Supreme black tea with bergamot" class="tea-image" />
-          <div class="card-content">
-            <h3>Earl Grey Supreme</h3>
-            <p style="font-size: 0.875rem; color: #666; margin-bottom: 0.5rem;">Ceylon & Bergamot</p>
-            <p>Our signature blend with Ceylon black tea, bergamot oil, and cornflower petals.</p>
-          </div>
-          <div class="card-footer" style="display: flex; justify-content: space-between; align-items: center;">
-            <span style="font-weight: 600; color: var(--color-tea-dark);">$28 / 50g</span>
-            <a href="https://buy.stripe.com/test_example_earl_grey" class="btn btn-primary" target="_blank">Buy Now</a>
-          </div>
-        </div>
-
-        <div class="card">
-          <img src="/images/black-tea-leaves.jpg" alt="Darjeeling First Flush black tea leaves" class="tea-image" />
+          <img src="/images/Darjeeling-First-Flush.jpg" alt="Darjeeling First Flush SFTGFOP" class="tea-image" />
           <div class="card-content">
             <h3>Darjeeling First Flush</h3>
             <p style="font-size: 0.875rem; color: #666; margin-bottom: 0.5rem;">West Bengal, India</p>
             <p>Light and delicate with muscatel notes. The champagne of teas from high-altitude gardens.</p>
           </div>
           <div class="card-footer" style="display: flex; justify-content: space-between; align-items: center;">
-            <span style="font-weight: 600; color: var(--color-tea-dark);">$42 / 50g</span>
-            <a href="https://buy.stripe.com/test_example_darjeeling" class="btn btn-primary" target="_blank">Buy Now</a>
+            <span style="font-weight: 600; color: var(--color-tea-dark);">₹1,280 / 50g</span>
+            <a href="https://buy.stripe.com/test_example_darjeeling_first" class="btn btn-primary" target="_blank">Buy Now</a>
           </div>
         </div>
 
         <div class="card">
-          <img src="/images/loose-tea-leaves.jpg" alt="English Breakfast black tea blend" class="tea-image" />
+          <img src="/images/mim-second-flush-leaf-n-cup@2x.webp" alt="Darjeeling Second Flush Muscatel" class="tea-image" />
           <div class="card-content">
-            <h3>English Breakfast</h3>
-            <p style="font-size: 0.875rem; color: #666; margin-bottom: 0.5rem;">Assam & Ceylon Blend</p>
-            <p>Full-bodied and malty, perfect with milk. Our carefully balanced breakfast blend.</p>
+            <h3>Darjeeling Second Flush</h3>
+            <p style="font-size: 0.875rem; color: #666; margin-bottom: 0.5rem;">Makaibari Estate, Darjeeling</p>
+            <p>Full-bodied with distinctive muscatel flavor and amber liquor. Peak season harvest.</p>
           </div>
           <div class="card-footer" style="display: flex; justify-content: space-between; align-items: center;">
-            <span style="font-weight: 600; color: var(--color-tea-dark);">$26 / 50g</span>
-            <a href="https://buy.stripe.com/test_example_breakfast" class="btn btn-primary" target="_blank">Buy Now</a>
+            <span style="font-weight: 600; color: var(--color-tea-dark);">₹1,150 / 50g</span>
+            <a href="https://buy.stripe.com/test_example_darjeeling_second" class="btn btn-primary" target="_blank">Buy Now</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="/images/darjeeling-moonlight-tea-500x500.webp" alt="Darjeeling Moonlight White Tea" class="tea-image" />
+          <div class="card-content">
+            <h3>Darjeeling Moonlight</h3>
+            <p style="font-size: 0.875rem; color: #666; margin-bottom: 0.5rem;">Thurbo Estate, Darjeeling</p>
+            <p>Rare white tea processed under moonlight. Delicate, sweet, and incredibly smooth.</p>
+          </div>
+          <div class="card-footer" style="display: flex; justify-content: space-between; align-items: center;">
+            <span style="font-weight: 600; color: var(--color-tea-dark);">₹1,750 / 50g</span>
+            <a href="https://buy.stripe.com/test_example_darjeeling_white" class="btn btn-primary" target="_blank">Buy Now</a>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <section class="section" id="oolong-teas">
+  <section class="section" id="nilgiri-teas">
     <div class="container">
-      <h2 style="margin-bottom: 2rem;">Oolong Teas</h2>
+      <h2 style="margin-bottom: 2rem;">Nilgiri & Traditional Blends</h2>
       <div class="grid grid-3">
         <div class="card">
-          <img src="/images/dried-tea-leaves.jpg" alt="Mountain Oolong tea from Taiwan" class="tea-image" />
+          <img src="/images/Nilgiri-Tea-Original-100_-Leaf-TheWholesalerCo-35762467.webp" alt="Nilgiri Orange Pekoe from Blue Mountains" class="tea-image" />
           <div class="card-content">
-            <h3>Mountain Oolong</h3>
-            <p style="font-size: 0.875rem; color: #666; margin-bottom: 0.5rem;">Alishan, Taiwan</p>
-            <p>High-altitude oolong with complex floral notes and a lingering honey finish.</p>
+            <h3>Nilgiri Orange Pekoe</h3>
+            <p style="font-size: 0.875rem; color: #666; margin-bottom: 0.5rem;">Nilgiri Hills, Tamil Nadu</p>
+            <p>Bright, citrusy tea from the Blue Mountains. Perfect for afternoon tea service.</p>
           </div>
           <div class="card-footer" style="display: flex; justify-content: space-between; align-items: center;">
-            <span style="font-weight: 600; color: var(--color-tea-dark);">$36 / 50g</span>
-            <a href="https://buy.stripe.com/test_example_mountain_oolong" class="btn btn-primary" target="_blank">Buy Now</a>
+            <span style="font-weight: 600; color: var(--color-tea-dark);">₹720 / 50g</span>
+            <a href="https://buy.stripe.com/test_example_nilgiri" class="btn btn-primary" target="_blank">Buy Now</a>
           </div>
         </div>
 
         <div class="card">
-          <img src="/images/dragon-well-green-new.jpg" alt="Da Hong Pao Big Red Robe oolong tea" class="tea-image" />
+          <img src="/images/newbyteas_loose_leaf_black_masala_chai.webp" alt="Traditional Indian Masala Chai Blend" class="tea-image" />
           <div class="card-content">
-            <h3>Da Hong Pao</h3>
-            <p style="font-size: 0.875rem; color: #666; margin-bottom: 0.5rem;">Wuyi Mountains, China</p>
-            <p>The legendary "Big Red Robe" with rich, roasted flavors and mineral complexity.</p>
+            <h3>Traditional Masala Chai</h3>
+            <p style="font-size: 0.875rem; color: #666; margin-bottom: 0.5rem;">Assam Base with Spices</p>
+            <p>Authentic spice blend with cardamom, cinnamon, ginger, and cloves. Pure tradition.</p>
           </div>
           <div class="card-footer" style="display: flex; justify-content: space-between; align-items: center;">
-            <span style="font-weight: 600; color: var(--color-tea-dark);">$48 / 50g</span>
-            <a href="https://buy.stripe.com/test_example_da_hong_pao" class="btn btn-primary" target="_blank">Buy Now</a>
+            <span style="font-weight: 600; color: var(--color-tea-dark);">₹780 / 50g</span>
+            <a href="https://buy.stripe.com/test_example_masala_chai" class="btn btn-primary" target="_blank">Buy Now</a>
           </div>
         </div>
 
         <div class="card">
-          <img src="/images/sencha-premium.jpg" alt="Iron Goddess Tie Guan Yin oolong tea" class="tea-image" />
+          <img src="/images/breakfast_blend.webp" alt="Indian Breakfast Blend Strong Tea" class="tea-image" />
           <div class="card-content">
-            <h3>Iron Goddess</h3>
-            <p style="font-size: 0.875rem; color: #666; margin-bottom: 0.5rem;">Fujian, China</p>
-            <p>Traditional Tie Guan Yin with orchid fragrance and smooth, sweet finish.</p>
+            <h3>Indian Breakfast Blend</h3>
+            <p style="font-size: 0.875rem; color: #666; margin-bottom: 0.5rem;">Assam & Darjeeling Blend</p>
+            <p>Perfect morning blend. Robust Assam CTC with delicate Darjeeling finish.</p>
           </div>
           <div class="card-footer" style="display: flex; justify-content: space-between; align-items: center;">
-            <span style="font-weight: 600; color: var(--color-tea-dark);">$34 / 50g</span>
-            <a href="https://buy.stripe.com/test_example_iron_goddess" class="btn btn-primary" target="_blank">Buy Now</a>
+            <span style="font-weight: 600; color: var(--color-tea-dark);">₹750 / 50g</span>
+            <a href="https://buy.stripe.com/test_example_indian_breakfast" class="btn btn-primary" target="_blank">Buy Now</a>
           </div>
         </div>
       </div>
@@ -191,14 +191,87 @@ import BaseLayout from '../layouts/BaseLayout.astro';
   <section class="section section-alt">
     <div class="container">
       <div style="text-align: center; max-width: 600px; margin: 0 auto;">
-        <h2>Perfect Your Brewing</h2>
+        <h2>Master the Art of Indian Tea</h2>
         <p>
-          Every tea comes with detailed brewing instructions, but we're always here to help you 
-          discover your perfect cup. From water temperature to steeping times, small details make a big difference.
+          From the perfect CTC chai to delicate first flush Darjeeling, each Indian tea has its own 
+          brewing tradition. Our experts will guide you through the authentic preparation methods 
+          passed down through generations of tea gardens.
         </p>
-        <a href="/contact" class="btn btn-primary">Get Brewing Guidance</a>
+        <a href="/contact" class="btn btn-primary">Get Indian Tea Guidance</a>
       </div>
     </div>
   </section>
 
 </BaseLayout>
+
+<script>
+  document.addEventListener('DOMContentLoaded', function() {
+    // Tea filtering functionality
+    const filterButtons = document.querySelectorAll('.filter-btn');
+    const teaCards = document.querySelectorAll('.product-card');
+    const regionSections = document.querySelectorAll('.region-section');
+    
+    filterButtons.forEach((button: Element) => {
+      button.addEventListener('click', function(this: HTMLButtonElement) {
+        const region = this.dataset.region;
+        
+        // Update active button
+        filterButtons.forEach((btn: Element) => {
+          const btnElement = btn as HTMLElement;
+          btn.classList.remove('active');
+          btnElement.style.background = 'transparent';
+          btnElement.style.color = 'var(--color-sage)';
+        });
+        
+        this.classList.add('active');
+        this.style.background = 'var(--color-sage)';
+        this.style.color = 'white';
+        
+        // Filter tea cards and sections
+        if (region === 'all') {
+          teaCards.forEach((card: Element) => {
+            const cardElement = card as HTMLElement;
+            cardElement.style.display = 'flex';
+            card.classList.add('animate-in');
+          });
+          regionSections.forEach((section: Element) => {
+            const sectionElement = section as HTMLElement;
+            sectionElement.style.display = 'block';
+          });
+        } else {
+          regionSections.forEach((section: Element) => {
+            const sectionElement = section as HTMLElement;
+            const htmlSection = section as HTMLElement;
+            if (htmlSection.dataset.region === region) {
+              sectionElement.style.display = 'block';
+            } else {
+              sectionElement.style.display = 'none';
+            }
+          });
+          
+          teaCards.forEach((card: Element) => {
+            const cardElement = card as HTMLElement;
+            const htmlCard = card as HTMLElement;
+            if (htmlCard.dataset.region === region) {
+              cardElement.style.display = 'flex';
+              card.classList.add('animate-in');
+            } else {
+              cardElement.style.display = 'none';
+            }
+          });
+        }
+      });
+    });
+    
+    // Enhanced product interactions
+    teaCards.forEach((card: Element) => {
+      card.addEventListener('mouseenter', function(this: HTMLElement) {
+        this.style.transform = 'translateY(-8px)';
+      });
+      
+      card.addEventListener('mouseleave', function(this: HTMLElement) {
+        this.style.transform = 'translateY(-4px)';
+      });
+    });
+  });
+</script>
